@@ -1,0 +1,10 @@
+# Logs gerados a cada execução
+*.log
+logs/
+
+# Arquivos do Python
+__pycache__/
+*.pyc
+
+# Configurações do editor
+.vscode/
